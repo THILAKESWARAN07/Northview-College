@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Northview College Events</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-top">
+        <div class="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/2232/2232688.png" alt="College Logo">
+            <h2>Northview College</h2>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">Admissions</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search by title or date">
+
+        <select id="categoryFilter">
+            <option value="All">All Categories</option>
+            <option value="Sports">Sports</option>
+            <option value="Workshop">Workshop</option>
+            <option value="Lecture">Guest Lecture</option>
+        </select>
+
+        <select id="dateFilter">
+            <option value="All">All Dates</option>
+            <option value="Today">Today</option>
+            <option value="Week">This Week</option>
+        </select>
+    </div>
+</header>
+
+<main class="container">
+    <div id="eventList" class="events"></div>
+
+    <div class="pagination">
+        <button id="prevBtn">Previous</button>
+        <span id="pageInfo"></span>
+        <button id="nextBtn">Next</button>
+    </div>
+</main>
+
+<footer>
+    <p>📞 +91 98765 43210 | 📧 info@northviewcollege.edu</p>
+    <div class="social">
+        <a href="#">LinkedIn</a>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+    </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
